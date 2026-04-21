@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Puskesmas | Pendaftaran Pasien</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1 class="logo">E-<span>PUSKESMAS</span></h1>
+        <nav>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Tentang Kami</a></li>
+            <li><a href="#">Layanan</a></li>
+            <li><a href="#" class="btn-pendaftaran">Pendaftaran Pasien</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="text">
+          <h2>Puskesmas, Rumah Kesehatan Keluarga Anda</h2>
+          <p>
+            Melayani dengan sepenuh hati untuk kesehatan masyarakat yang lebih
+            baik.
+          </p>
+        </div>
+        <div class="image-placeholder">
+          <img src="psukesmas.jpg" alt="" srcset="" class="img-box" />
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <div class="container">
+        <div class="form-card">
+          <h3>Silahkan Mengisi Form Pendaftaran Berikut</h3>
+          <form action="proses.php" method="POST">
+            <div class="input-group">
+              <label>Nomor Induk Kependudukan (NIK)</label>
+              <input
+                type="number"
+                name="nik"
+                placeholder="Contoh: 3201xxxxxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label>Nama Lengkap</label>
+              <input
+                type="text"
+                name="nama"
+                placeholder="Masukkan nama sesuai KTP"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label>Alamat</label>
+              <textarea
+                name="alamat"
+                rows="3"
+                placeholder="Alamat lengkap saat ini"
+              ></textarea>
+            </div>
+
+            <div class="input-group">
+              <label>Nomor Telepon</label>
+              <input
+                type="tel"
+                name="telp"
+                placeholder="08xxxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <label>Pilih Poli</label>
+              <select name="poli" required>
+                <option value="">-- Pilih Layanan Poli --</option>
+                <option value="1">Poli Umum</option>
+                <option value="2">Poli Anak</option>
+                <option value="3">Poli Gigi</option>
+                <option value="4">Poli Kandungan</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-submit">Daftar Sekarang</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 E-PUSKESMAS - All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
